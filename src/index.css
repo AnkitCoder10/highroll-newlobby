@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Light Theme */
+:root {
+    --page-bg: #F6F5F1;
+    --header-bg: #FFFFFF;
+    --card-bg: #FBFAF7;
+    --button-bg: #D9B659;
+    --text-primary: #0C0C0D;
+    --border-primary: #E2DDCE;
+    /* Hero Section */
+    --section-bg: #FFFFFF;
+    --hero-bg: #FBF6EC;
+    --hero-border: #E2DDCE;
+    --hero-card-border: #D9B659;
+    --hero-arrow-bg: #FBFAF7;
+    --hero-arrow-text: #D9B659;
+    --gamesBtn-bg: #FAF3E2;
+    --cardBorder-border: #EAE7DD;
+
+    /* Games Search & Filters - Light */
+    --filter-bg: #FFFFFF;
+    --filter-border: #E2DDCE;
+    --filter-icon: #A77B22;
+    --filter-placeholder: #898989;
+    --filter-button: #FFFFFF;
+    --filter-count: #F0EFEB;
+    --filter-count-text: #6D6E72;
+    --filter-active: #111111;
+    --filter-active-text: #FFFFFF;
+}
+
+/* Dark Theme */
+.dark {
+    --page-bg: #08080B;
+    --header-bg: #171717;
+    --card-bg: #202020;
+    --button-bg: #D9B659;
+    --text-primary: #FFFFFF;
+    --border-primary: #383A45;
+    /* Hero Section */
+    --section-bg: #101116;
+    --hero-bg: #1C1C20;
+    --hero-border: #303036;
+    --hero-card-border: #D9B659;
+    --hero-arrow-bg: #111111;
+    --hero-arrow-text: #F3E4B7;
+    --gamesBtn-bg: #2E2B25;
+    --cardBorder-border: #272932;
+
+    /* Games Search & Filters - Dark */
+    --filter-bg: #17181D;
+    --filter-border: #383A45;
+    --filter-icon: #D9B659;
+    --filter-placeholder: #898B95;
+    --filter-button: #17181D;
+    --filter-count: #30323A;
+    --filter-count-text: #A5A6AE;
+    --filter-active: #08080B;
+    --filter-active-text: #FFFFFF;
+}
+
+@theme inline {
+    --font-poppins: "Poppins", sans-serif;
+
+    --color-page: var(--page-bg);
+    --color-header: var(--header-bg);
+    --color-card: var(--card-bg);
+    --color-button: var(--button-bg);
+    --color-body-color: var(--text-primary);
+    --color-border-primary: var(--border-primary);
+    /* Hero Tailwind Classes */
+    --color-sectionbg: var(--section-bg);
+    --color-hero: var(--hero-bg);
+    --color-hero-border: var(--hero-border);
+    --color-hero-card-border: var(--hero-card-border);
+    --color-hero-arrow: var(--hero-arrow-bg);
+    --color-hero-arrow-text: var(--hero-arrow-text);
+    --color-gamesBtnbg: var(--gamesBtn-bg);
+    --color-cardBorder: var(--cardBorder-border);
+
+    /* Games Search & Filters */
+    --color-filter-bg: var(--filter-bg);
+    --color-filter-border: var(--filter-border);
+    --color-filter-icon: var(--filter-icon);
+    --color-filter-placeholder: var(--filter-placeholder);
+    --color-filter-button: var(--filter-button);
+    --color-filter-count: var(--filter-count);
+    --color-filter-count-text: var(--filter-count-text);
+    --color-filter-active: var(--filter-active);
+    --color-filter-active-text: var(--filter-active-text);
+}
+
+.shine-button {
+    position: absolute;
+    overflow: hidden;
+}
+
+.shine-button::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 70%;
+    height: 200%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.55),
+            transparent);
+    transform: skewX(-25deg);
+    animation: buttonShine 2s linear infinite;
+}
+
+@keyframes buttonShine {
+    0% {
+        left: -60%;
+    }
+
+    100% {
+        left: 130%;
+    }
+}
